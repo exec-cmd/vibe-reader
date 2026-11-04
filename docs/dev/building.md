@@ -48,6 +48,11 @@ cargo install --path src/cli
 cargo install --path src/gui
 ```
 
+The `Makefile` wraps these commands. `make help` lists the targets: `run`,
+`cli`, `build`, `release`, `check`, `format`, `lint`, `test`, `measure`,
+`vendor`, `install`, `clean`. `make cli ARGS="list --json"` passes arguments to
+the CLI, and `HOME_DIR=/tmp/vr` sets `VIBE_READER_HOME` for a target.
+
 ## Measure startup
 
 ```bash

@@ -21,7 +21,7 @@ cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace
 ```
 
-Run the CLI with `cargo run -p vibe-reader -- --help` and the window with `cargo run -p vibe-reader-gui`. Set `VIBE_READER_HOME` to a temporary directory to keep test data away from the real library.
+`make check` runs the same three. Run the CLI with `cargo run -p vibe-reader -- --help` and the window with `cargo run -p vibe-reader-gui`. Set `VIBE_READER_HOME` to a temporary directory to keep test data away from the real library.
 
 ## Rules that the code does not show
 
