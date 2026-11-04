@@ -1,17 +1,35 @@
+<div align="center">
+
 # vibe-reader
 
-vibe-reader is a desktop book reader for Linux. It shows EPUB, FB2, Markdown,
-TXT, HTML and PDF with careful typography, and each book can have its own
-atmosphere: a palette, a pair of fonts, a background, quiet rain or snow,
-chapter drawings and illustrations.
+**A desktop book reader for Linux, with an atmosphere for every book.**
 
-There is no AI inside the app. The `vibe-reader` command-line tool and the
-bundled Skills let the agent you already use (Claude Code, Codex, opencode and
-others) read your library, discuss the chapter you are on without spoilers,
-keep notes and set the atmosphere. The reader window shows what the agent does
-as it happens.
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Rust 1.90+](https://img.shields.io/badge/rust-1.90%2B-orange.svg)
+![Platform: Linux](https://img.shields.io/badge/platform-Linux-lightgrey.svg)
 
-[Русская версия](README_RU.md)
+[Quick start](#quick-start) · [Reading](#reading) · [Atmosphere](#atmosphere-and-sound) · [AI agents](#ai-agents) · [Docs](docs/user/getting-started.md) · [Русская версия](README_RU.md)
+
+<img src="docs/img/reading-rain.png" alt="vibe-reader: Crime and Punishment with rain" width="880">
+
+</div>
+
+vibe-reader shows EPUB, FB2, Markdown, TXT, HTML and PDF with careful typography. Each book can have its own atmosphere: a palette, a pair of fonts, a background, quiet rain or snow, chapter drawings and illustrations.
+
+There is no AI inside the app. The `vibe-reader` command-line tool and the bundled Skills let the agent you already use (Claude Code, Codex, opencode and others) read your library, discuss the chapter you are on without spoilers, keep notes and set the atmosphere. The reader window shows what the agent does as it happens.
+
+<table>
+<tr>
+<td width="50%"><img src="docs/img/reading-noir.png" alt="Noir preset"></td>
+<td width="50%"><img src="docs/img/reading-storm.png" alt="Storm preset"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>noir</b>: The Count of Monte Cristo</sub></td>
+<td align="center"><sub><b>storm</b>: Frankenstein</sub></td>
+</tr>
+</table>
+
+<p align="center"><img src="docs/img/library.png" alt="The library: shelves with book spines" width="880"></p>
 
 ## Quick start
 

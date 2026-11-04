@@ -1,17 +1,35 @@
+<div align="center">
+
 # vibe-reader
 
-vibe-reader — десктопная читалка для Linux. Она показывает
-EPUB, FB2, Markdown, TXT, HTML и PDF с аккуратной типографикой, а у каждой книги
-может быть своя атмосфера: палитра, пара шрифтов, фон, тихий дождь или снег,
-рисунки в начале глав и иллюстрации.
+**Десктопная читалка для Linux, у каждой книги которой своя атмосфера.**
 
-Встроенного ИИ в приложении нет. Консольная утилита `vibe-reader` и
-поставляемые Skills дают агенту, которым вы уже пользуетесь (Claude Code, Codex,
-opencode и другие), читать библиотеку, обсуждать текущую главу без спойлеров,
-вести заметки и настраивать атмосферу. Окно читалки сразу показывает, что делает
-агент.
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Rust 1.90+](https://img.shields.io/badge/rust-1.90%2B-orange.svg)
+![Platform: Linux](https://img.shields.io/badge/platform-Linux-lightgrey.svg)
 
-[English version](README.md)
+[Быстрый старт](#быстрый-старт) · [Чтение](#чтение) · [Атмосфера](#атмосфера-и-звук) · [AI-агенты](#ai-агенты) · [Документация](docs/user/getting-started.md) · [English](README.md)
+
+<img src="docs/img/reading-rain.png" alt="vibe-reader: Crime and Punishment with rain" width="880">
+
+</div>
+
+vibe-reader показывает EPUB, FB2, Markdown, TXT, HTML и PDF с аккуратной типографикой. У каждой книги может быть своя атмосфера: палитра, пара шрифтов, фон, тихий дождь или снег, рисунки в начале глав и иллюстрации.
+
+Встроенного ИИ в приложении нет. Консольная утилита `vibe-reader` и поставляемые Skills дают агенту, которым вы уже пользуетесь (Claude Code, Codex, opencode и другие), читать библиотеку, обсуждать текущую главу без спойлеров, вести заметки и настраивать атмосферу. Окно читалки сразу показывает, что делает агент.
+
+<table>
+<tr>
+<td width="50%"><img src="docs/img/reading-noir.png" alt="Noir preset"></td>
+<td width="50%"><img src="docs/img/reading-storm.png" alt="Storm preset"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>noir</b>: «Граф Монте-Кристо»</sub></td>
+<td align="center"><sub><b>storm</b>: «Франкенштейн»</sub></td>
+</tr>
+</table>
+
+<p align="center"><img src="docs/img/library.png" alt="Библиотека: полки с корешками книг" width="880"></p>
 
 ## Быстрый старт
 
@@ -53,10 +71,10 @@ AppImage прикладываются к каждому [релизу на GitHu
 - `vibe-reader open notes.md --lite` открывает один файл без библиотеки;
   Markdown обновляется при сохранении.
 
-Подробнее: [начало работы](docs/user/ru/getting-started.md),
-[библиотека](docs/user/ru/library.md), [чтение](docs/user/ru/reading.md),
-[PDF](docs/user/ru/pdf.md), [клавиши](docs/user/ru/keyboard.md),
-[переводчик](docs/user/ru/translator.md).
+Подробнее: [начало работы](docs/user/getting-started.md),
+[библиотека](docs/user/library.md), [чтение](docs/user/reading.md),
+[PDF](docs/user/pdf.md), [клавиши](docs/user/keyboard.md),
+[переводчик](docs/user/translator.md).
 
 ## Атмосфера и звук
 
@@ -70,11 +88,11 @@ vibe-reader art add 3 ./map.png --locator ch:2:4800 --as page
 и mountain. Профили описываются декларативно в TOML или JSON по проверяемой
 схеме: только встроенные шрифты, и ни один профиль не сделает текст
 нечитаемым. Остальной интерфейс можно перекрасить на лету файлом
-`~/.config/vibe-reader/ui/user.css`. См. [атмосферу](docs/user/ru/atmosphere.md).
+`~/.config/vibe-reader/ui/user.css`. См. [атмосферу](docs/user/atmosphere.md).
 
 У каждого пресета есть фоновый звук: дождь, гроза, огонь, ветер или гул. Звук
 создаётся в окне, по умолчанию выключен и включается клавишей `S`. См.
-[звук](docs/user/ru/sound.md).
+[звук](docs/user/sound.md).
 
 ## AI-агенты
 
@@ -97,14 +115,14 @@ vibe-reader skills install            # Claude Code; --dir для других �
 Агенты читают только до вашей позиции, если вы не попросите иначе, подписывают
 всё, что пишут, умеют это отменить, не могут удалять книги и видят ваши
 привычки чтения только с вашего разрешения. Текст книг передаётся им как
-недоверенные данные. См. [агентов](docs/user/ru/agents.md) и
-[справочник CLI](docs/user/ru/cli.md).
+недоверенные данные. См. [агентов](docs/user/agents.md) и
+[справочник CLI](docs/user/cli.md).
 
 ## Настройки
 
 Настройки лежат в `~/.config/vibe-reader/config.toml`, библиотека в одном
 файле SQLite в `~/.local/share/vibe-reader/`. Ничего не уходит с компьютера.
-См. [конфигурацию](docs/user/ru/configuration.md).
+См. [конфигурацию](docs/user/configuration.md).
 
 ## Участие в разработке
 
