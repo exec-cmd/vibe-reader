@@ -1,5 +1,3 @@
-[Русская версия](ru/reading.md)
-
 # Reading
 
 ## The reader

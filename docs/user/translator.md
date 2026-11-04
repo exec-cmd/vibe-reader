@@ -1,5 +1,3 @@
-[Русская версия](ru/translator.md)
-
 # Translator
 
 The translator shows a translation of a passage in a card at the bottom-right

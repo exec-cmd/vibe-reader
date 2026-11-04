@@ -1,5 +1,3 @@
-[Русская версия](ru/library.md)
-
 # Library
 
 The library is the main view of the window. It shows your books, groups them,

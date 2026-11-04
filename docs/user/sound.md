@@ -1,5 +1,3 @@
-[Русская версия](ru/sound.md)
-
 # Sound
 
 vibe-reader can play ambient sound while you read: rain, a storm, a fire, wind or

@@ -1,5 +1,3 @@
-[Русская версия](ru/configuration.md)
-
 # Configuration
 
 ## Settings

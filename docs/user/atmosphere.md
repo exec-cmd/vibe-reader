@@ -1,5 +1,3 @@
-[Русская версия](ru/atmosphere.md)
-
 # Atmosphere
 
 Each book can carry its own look: palette, a pair of fonts, a background, quiet

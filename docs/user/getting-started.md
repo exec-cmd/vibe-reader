@@ -1,5 +1,3 @@
-[Русская версия](ru/getting-started.md)
-
 # Getting started
 
 ## Install

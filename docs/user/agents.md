@@ -1,5 +1,3 @@
-[Русская версия](ru/agents.md)
-
 # Using vibe-reader with AI agents
 
 vibe-reader has no AI inside. Any agent that can run shell commands (Claude

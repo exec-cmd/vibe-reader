@@ -1,5 +1,3 @@
-[Русская версия](ru/cli.md)
-
 # Command-line reference
 
 `vibe-reader` works with the same library as the reader window. Every command

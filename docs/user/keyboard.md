@@ -1,5 +1,3 @@
-[Русская версия](ru/keyboard.md)
-
 # Keyboard
 
 vibe-reader is built for the keyboard. The mouse and touchpad work too.

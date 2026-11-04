@@ -1,5 +1,3 @@
-[Русская версия](ru/pdf.md)
-
 # PDF
 
 PDF books open in the same reader window as other books. This page describes
