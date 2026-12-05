@@ -1,27 +1,42 @@
 <div align="center">
 
-# vibe-reader
+<h1>vibe-reader</h1>
+<img src="src/gui/icons/icon.png" alt="vibe-reader logo" width="96" />
 
-**A desktop book reader for Linux, with an atmosphere for every book.**
+<p>A desktop book reader for Linux, with an atmosphere for every book.</p>
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Rust 1.90+](https://img.shields.io/badge/rust-1.90%2B-orange.svg)
-![Platform: Linux](https://img.shields.io/badge/platform-Linux-lightgrey.svg)
+<p>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT" /></a>
+  <img src="https://img.shields.io/badge/rust-1.90%2B-orange.svg" alt="Rust 1.90+" />
+  <img src="https://img.shields.io/badge/platform-Linux-lightgrey.svg" alt="Platform: Linux" />
+</p>
 
-[Quick start](#quick-start) · [Reading](#reading) · [Atmosphere](#atmosphere-and-sound) · [AI agents](#ai-agents) · [Docs](docs/user/getting-started.md) · [Русская версия](README_RU.md)
-
-<img src="docs/img/reading-rain.png" alt="vibe-reader: Crime and Punishment with rain" width="880">
+<p>
+  <strong>English</strong> · <a href="README.RU.md">Русский</a>
+  &nbsp;|&nbsp;
+  <a href="#install">Install</a> · <a href="#usage">Usage</a> · <a href="docs/user/getting-started.md">Docs</a> · <a href="https://github.com/exec-cmd/vibe-reader/releases">Releases</a>
+</p>
 
 </div>
+
+## About
 
 vibe-reader shows EPUB, FB2, Markdown, TXT, HTML and PDF with careful typography. Each book can have its own atmosphere: a palette, a pair of fonts, a background, quiet rain or snow, chapter drawings and illustrations.
 
 There is no AI inside the app. The `vibe-reader` command-line tool and the bundled Skills let the agent you already use (Claude Code, Codex, opencode and others) read your library, discuss the chapter you are on without spoilers, keep notes and set the atmosphere. The reader window shows what the agent does as it happens.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/img/reading-rain.png" alt="vibe-reader: Crime and Punishment with rain" width="880" />
+  <br />
+  <sub><b>rain</b>: Crime and Punishment</sub>
+</p>
+
 <table>
 <tr>
-<td width="50%"><img src="docs/img/reading-noir.png" alt="Noir preset"></td>
-<td width="50%"><img src="docs/img/reading-storm.png" alt="Storm preset"></td>
+<td width="50%"><img src="docs/img/reading-noir.png" alt="Noir preset" /></td>
+<td width="50%"><img src="docs/img/reading-storm.png" alt="Storm preset" /></td>
 </tr>
 <tr>
 <td align="center"><sub><b>noir</b>: The Count of Monte Cristo</sub></td>
@@ -29,27 +44,49 @@ There is no AI inside the app. The `vibe-reader` command-line tool and the bundl
 </tr>
 </table>
 
-<p align="center"><img src="docs/img/library.png" alt="The library: shelves with book spines" width="880"></p>
+<p align="center">
+  <img src="docs/img/library.png" alt="The library: shelves with book spines" width="880" />
+  <br />
+  <sub>The library: shelves with book spines</sub>
+</p>
 
-## Quick start
+## Install
 
-Requirements: Rust 1.90 or newer and, for the window, WebKitGTK 4.1
-(see [building](docs/dev/building.md)).
+### Linux
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/exec-cmd/vibe-reader/main/install.sh | sh
+```
+
+The interactive installer checks your Linux x86_64 environment and lets you choose between:
+
+1. **Prebuilt binaries** (`vibe-reader` + `vibe-reader-gui` from the latest GitHub Release `.tar.gz` into `~/.local/bin`, default)
+2. **AppImage** (`vibe-reader.AppImage` into `~/.local/bin/vibe-reader.AppImage`)
+3. **Build from source** (`git clone` + `cargo install`)
+
+### Other methods
+
+**GitHub Releases:** download the `.tar.gz` archive or `.AppImage` (with `SHA256SUMS`) from [GitHub Releases](https://github.com/exec-cmd/vibe-reader/releases).
+
+**Build from source** (requires Rust 1.90 or newer and, for the window, WebKitGTK 4.1 — see [building](docs/dev/building.md)):
 
 ```bash
-git clone https://github.com/exec-cmd/vibe-reader
+git clone https://github.com/exec-cmd/vibe-reader.git
 cd vibe-reader
 cargo install --path src/cli
 cargo install --path src/gui
+```
 
+## Usage
+
+```bash
 vibe-reader add ~/Books/crime-and-punishment.epub --shelf Classics
 vibe-reader open
 ```
 
-Drop more files onto the window or press **Add books**. Release archives and an
-AppImage are attached to each [GitHub release](https://github.com/exec-cmd/vibe-reader/releases).
+Drop more files onto the window or press **Add books**. You can also launch the window directly with `vibe-reader-gui`.
 
-## Reading
+### Reading
 
 - One window holds the library and the book. Recent books stand as spines,
   the library groups by your shelves or by author, and the reading page has
@@ -76,7 +113,7 @@ More: [getting started](docs/user/getting-started.md),
 [PDF](docs/user/pdf.md), [keyboard](docs/user/keyboard.md),
 [translator](docs/user/translator.md).
 
-## Atmosphere and sound
+### Atmosphere and sound
 
 ```bash
 vibe-reader atmosphere set --book 3 --preset rain
@@ -94,7 +131,7 @@ Each preset has an ambient sound: rain, storm, fire, wind or hum. The sound is
 generated in the window, is off by default, and turns on with `S`. See
 [sound](docs/user/sound.md).
 
-## AI agents
+### AI agents
 
 ```bash
 vibe-reader skills install            # Claude Code; --dir for other agents
@@ -117,27 +154,8 @@ they write, can undo it, cannot remove books, and see your reading habits only
 if you allow it. Book text is passed to them as untrusted data. See
 [agents](docs/user/agents.md) and the [CLI reference](docs/user/cli.md).
 
-## Configuration
+### Configuration
 
 Settings live in `~/.config/vibe-reader/config.toml` and the library in one
 SQLite file in `~/.local/share/vibe-reader/`. Nothing leaves your computer.
 See [configuration](docs/user/configuration.md).
-
-## Contributing
-
-Start with [CONTRIBUTING.md](CONTRIBUTING.md) and
-[architecture](docs/dev/architecture.md). Planned work is in the
-[roadmap](docs/dev/roadmap.md).
-
-## Built with
-
-Rust and [Tauri](https://tauri.app/) with the system webview. Books are parsed
-with `zip`, `quick-xml`, `pulldown-cmark` and `pdf-extract` and sanitized with
-`ammonia`; the library is SQLite through `rusqlite`. The window uses
-[KaTeX](https://katex.org/), [highlight.js](https://highlightjs.org/) and
-[pdf.js](https://mozilla.github.io/pdf.js/), and fonts under the SIL Open Font
-License.
-
-## License
-
-Licensed under the [MIT license](LICENSE).
